@@ -18,6 +18,15 @@ body{
     background-color: #f5f0e8;
     color: #2a2a2a;
 }
+
+body.sobreNosotros {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    font-family: Georgia, 'Times New Roman', serif;
+    background-color: #f5f0e8;
+    color: #2a2a2a;
+}
 main {
     display: flex;
     flex-direction: column;
@@ -99,7 +108,24 @@ main {
     position: sticky;
     top: 0; /*ESTO FIJA LA BARRA LATERAL EN LA PARTE SUPERIOR*/
     z-index:10;/*ESTO PERMITE QUE QUEDE ARRIBA DE TODA LA PAGINA Y SIEMPRE VA A PREVALECER*/
+    justify-content: center; /*ESTO PERMITE QUE EL TEXTO DE LA BARRA LATERAL SE CENTRE EN LA PARTE SUPERIOR*/
 }
+
+.topbar_sobreNosotros{
+    width: 100%;
+    display: flex; /*ESTO ME ORGANIZA LOS ESPACIOS PARA QUE QUEDEN EN FILA */
+    align-items: center; /*ESTO ME PERMITE ORGANIZAR TODOS LOS BLOQUES DE MANERA CENTRADA*/
+    gap: 20px; /*ESTO ME DEJA ASIGNARLE UN PEQUENO ESPACIO ENTRE OTROS*/
+    padding: 16px 28px; /*ESTO HACE QUE SE GENERE UN ESPACIO POR TODOS LOS LADOS*/
+    background-color: #fffaf0; 
+    border-bottom: 1px solid #e0d5c0; /*ESTO GENERA UNA LINEA QUE SEPARA EL TEXTO DEL SIDEBAR*/
+    position: sticky;
+    top: 0; /*ESTO FIJA LA BARRA LATERAL EN LA PARTE SUPERIOR*/
+    z-index:10;/*ESTO PERMITE QUE QUEDE ARRIBA DE TODA LA PAGINA Y SIEMPRE VA A PREVALECER*/
+    justify-content: center; /*ESTO PERMITE QUE EL TEXTO DE LA BARRA LATERAL SE CENTRE EN LA PARTE SUPERIOR*/
+}
+
+
 .topbar-nav ul { /*ESTO AJUSTA CADA PARTE DEL LISTADO DE ENLACES DE MANERA EQUITATIVA*/
     display: flex;
     align-items: center;
@@ -333,4 +359,41 @@ footer { /*ESTO ACOMODA DE BUENA MANERA EL FOOTER AL FINAL DE LA PAGINA*/
 .btn-limpiar:hover {
     background-color: #ffd27a;
     color: #3d2a0f;
+}
+
+/* ESTA ES LA EDICION AL LOS ARTICULOS DEL SOBRE NOSOTROS
+*/
+
+.texto-articulo {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 40px 28px 60px;
+    line-height: 1.75;
+}
+
+.texto-articulo h1 {
+    font-size: 28px;
+    letter-spacing: 3px;
+    color: var(--color-sidebar);
+    margin-bottom: 28px;
+    text-align: center;
+    text-transform: uppercase;
+}
+
+.texto-articulo h2 {
+    font-size: 15px;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    color: #865b09;
+    margin-top: 40px;
+    margin-bottom: 14px;
+    padding-bottom: 8px;
+    border-bottom: 1px solid var(--color-borde);
+}
+
+.texto-articulo p {
+    margin-bottom: 16px;
+    font-size: 15px;
+    color: var(--color-texto);
+    text-align: justify;
 }
