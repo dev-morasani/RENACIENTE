@@ -1,14 +1,115 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=\, initial-scale=1.0">
-    <title>Pago y Envío</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pago y envío — RENACIENTE</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="../styles/styles.css">
 </head>
-<body>
+<body class="pago_envio">
+
+    <main class="contenido_principal">
+
+        <!-- TOPBAR SIMPLIFICADO -->
+        <header class="topbar_pago_envio"">
+            
+            <nav>
+                <ul>
+                    <li><a href="./carrito.html">← Volver al carrito</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <!-- LAYOUT DE 2 COLUMNAS -->
+        <div class="layout-pago">
+
+            <!-- COLUMNA IZQUIERDA: FORMULARIO -->
+            <section class="formulario">
+                <h1>Datos de envío y pago</h1>
+                <p class="subtitulo">Completa tus datos para confirmar el pedido</p>
+
+                <form id="form-pago">
+
+                    <!-- Datos personales -->
+                    <div class="campo">
+                        <label for="nombre_cliente">Nombre completo</label>
+                        <input id="nombre_cliente" type="text" name="nombre_cliente" placeholder="Juan Pérez" required autocomplete="name">
+                    </div>
+
+                    <div class="campo">
+                        <label for="correo">Correo electrónico</label>
+                        <input id="correo" type="email" name="correo" placeholder="tu@correo.com" required autocomplete="email">
+                    </div>
+
+                    <div class="campo">
+                        <label for="telefono">Teléfono</label>
+                        <input id="telefono" type="tel" name="telefono" placeholder="300 123 4567" required autocomplete="tel">
+                    </div>
+
+                    <!-- Dirección de envío -->
+                    <div class="campo">
+                        <label for="direccion">Dirección</label>
+                        <input id="direccion" type="text" name="direccion" placeholder="Calle 10 #5-20, Apto 301" required autocomplete="street-address">
+                    </div>
+
+                    <div class="campo">
+                        <label for="ciudad">Ciudad</label>
+                        <input id="ciudad" type="text" name="ciudad" placeholder="Medellín" required autocomplete="address-level2">
+                    </div>
+
+                    <div class="campo">
+                        <label for="departamento">Departamento</label>
+                        <input id="departamento" type="text" name="departamento" placeholder="Antioquia" required autocomplete="address-level1">
+                    </div>
+
+                    <!-- Método de pago -->
+                    <div class="campo">
+                        <label for="metodo_pago">Método de pago</label>
+                        <select id="metodo_pago" name="metodo_pago" required>
+                            <option value="">Selecciona un método</option>
+                            <option value="tarjeta">Tarjeta de crédito/débito</option>
+                            <option value="transferencia">Transferencia bancaria</option>
+                            <option value="efectivo" id="opcion-efectivo">Efectivo contra entrega</option>
+                        </select>
+                        <p id="aviso-contraentrega" class="stock-info" style="display:none; margin-top:8px;">
+                            El pago contra entrega solo está disponible para usuarios con cuenta iniciada.
+                        </p>
+                    </div>
+
+                    <!-- Notas -->
+                    <div class="campo">
+                        <label for="notas">Notas (opcional)</label>
+                        <textarea id="notas" name="notas" rows="3" placeholder="Instrucciones para la entrega..."></textarea>
+                    </div>
+
+                    <button type="submit" id="btn-confirmar">Confirmar pedido</button>
+                </form>
+            </section>
+
+            <!-- COLUMNA DERECHA: RESUMEN DEL CARRITO -->
+            <aside class="resumen-compra">
+                <h2>Resumen del pedido</h2>
+                <div id="resumen-items">
+                    <!-- JS inyecta los ítems aquí -->
+                    <p class="vacio">Cargando resumen...</p>
+                </div>
+                <div class="totales" id="resumen-totales">
+                    <!-- JS inyecta subtotal, envío, total -->
+                </div>
+            </aside>
+
+        </div>
+
+    </main>
+
+    <footer>TODOS LOS DERECHOS RESERVADOS</footer>
+
+    <script src="../js/carrito.js"></script>
+    <script src="../js/pago.js"></script>
     
 
 
-    
 </body>
 </html>

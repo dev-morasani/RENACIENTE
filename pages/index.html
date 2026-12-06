@@ -9,7 +9,7 @@
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
     <link rel="stylesheet" href="../styles/styles.css">
 </head>
-<body>
+<body class = 'index'>
          
         <aside class = 'sidebar'>
             <div class ='nombre_tienda'>RENACIENTE </div>  
@@ -28,26 +28,26 @@
             <div class="grupo-categorias">
                 <h2>Mangas</h2>
                 <ul>
-                <li><a href="">Manga corta</a></li>
-                <li><a href="">Manga larga</a></li>
-                <li><a href="">Manga tres cuartos</a></li>
-                <li><a href="">Sin mangas</a></li>
-                <li><a href="">Manga raglán</a></li>
-                <li><a href="">Manga caída</a></li>
-                <li><a href="">Manga jamón</a></li>
-                <li><a href="">Manga farol</a></li>
-                <li><a href="">Manga murciélago</a></li>
+                <li><a href="#" data-categoria="manga-corta">Manga corta</a></li>
+                <li><a href="#" data-categoria="manga-larga">Manga larga</a></li>
+                <li><a href="#" data-categoria="manga-tres-cuartos">Manga tres cuartos</a></li>
+                <li><a href="#" data-categoria="sin-mangas">Sin mangas</a></li>
+                <li><a href="#" data-categoria="manga-raglan">Manga raglán</a></li>
+                <li><a href="#" data-categoria="manga-caida">Manga caída</a></li>
+                <li><a href="#" data-categoria="manga-jamon">Manga jamón</a></li>
+                <li><a href="#" data-categoria="manga-farol">Manga farol</a></li>
+                <li><a href="#" data-categoria="manga-murcielago">Manga murciélago</a></li>
                 </ul>
             </div>
             <div class="grupo-categorias">
                 <h2>Cortes</h2>
                 <ul>
-                <li><a href="">Slim fit</a></li>
-                <li><a href="">Regular fit</a></li>
-                <li><a href="">Relaxed fit</a></li>
-                <li><a href="">Oversize</a></li>
-                <li><a href="">Cropped</a></li>
-                <li><a href="">Boxy</a></li>
+                <li><a href="#" data-categoria="slim-fit">Slim fit</a></li>
+                <li><a href="#" data-categoria="regular-fit">Regular fit</a></li>
+                <li><a href="#" data-categoria="relaxed-fit">Relaxed fit</a></li>
+                <li><a href="#" data-categoria="oversize">Oversize</a></li>
+                <li><a href="#" data-categoria="cropped">Cropped</a></li>
+                <li><a href="#" data-categoria="boxy">Boxy</a></li>
                 </ul>
             </div>
             
@@ -66,9 +66,7 @@
                     <li><a href="./sobreNosotros.html">Sobre Nosotros</a></li>
                     <li><a href="./contacto.html">Contacto</a></li>
                     </ul>
-                    
             </nav>
-            
             <div class="acciones">    
                 <a href="../pages/carrito.html" class='carrito-menu' aria-label="Ver carrito">    
                     <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-shopping-cart-heart">
@@ -79,11 +77,16 @@
                         <path d="M18 22l3.35 -3.284a2.143 2.143 0 0 0 .005 -3.071a2.242 2.242 0 0 0 -3.129 -.006l-.224 .22l-.223 -.22a2.242 2.242 0 0 0 -3.128 -.006a2.143 2.143 0 0 0 -.006 3.071l3.355 3.296" />
                     </svg>
                 </a>
-                
-                <!--------AUN FALTA CREAR LA LISTA DESPLEGABLE DE LAS OPCIONES ------------------->
-                <!-- ADICIONAL, AUN FALTA CREAR LA PESTANA PARA PODER CREAR LA CUENTA O INGRESAR LA MISMA-->
-                <button class="menu-opciones" aria-label="Más opciones" aria-expanded="false" aria-controls="menu-opciones">⋮</button>
-            </div> 
+
+                <div id="usuario-menu" class="usuario-menu">
+                    <a href="../pages/login.html" class='login-menu' aria-label="Iniciar sesión"> 
+                        <button class="btn-login" type="button">Iniciar sesión</button>
+                    </a>    
+                    <a href="../pages/registro_user.html" class='login-menu' aria-label="Registrate"> 
+                        <button class="btn-login" type="button">Registrarse</button>
+                    </a>
+                </div>
+            </div>
         </header>
         <h1 class="titulo-vitrina">Camisetas RENACIENTE</h1>
          <div class="grupo-categorias filtro-tallas"> 
@@ -96,68 +99,25 @@
             <label><input type="checkbox" value="XXL"> XXL</label>
         </div>
 
+        <div class="ordenar-precio">
+            <label for="orden-precio">Ordenar por precio:</label>
+            <select id="orden-precio">
+                <option value="desc">Mayor a menor</option>
+                <option value="asc">Menor a mayor</option>
+            </select>
+        </div>
+
         <button id="btn-limpiar" class="btn-limpiar">Limpiar filtros</button>
-    </div>
+        </div>
         <!-- HAY MUCHAS PRENDAS COPIADAS Y PEGADAS, ES POR ESO QUE CERRE LA VITRINA,
                 Y SOLO ABRIRLA CUANDO SEA NECESARIO-->
-        <section class = 'vitrina'>
-                <article class= 'prenda' data-tallas='S' data-categoria="cuello-redondo">
-                  <a href="../pages/detalleProductos.html">
-                        <img src="../src/assets/modelo_camiseta_renaciente_short.png"
-                        alt="Camiseta negra de cuello redondo">
-                    </a>                 
-                    <h3> CAMISETA CUELLO REDONDO</h3>
-                    <p class = 'precio'> $56.000</p>           
-                </article>
-                <article class= 'prenda' data-tallas='M' data-categoria="cuello-en-v">
-                  <a href="../pages/detalleProductos.html">
-                        <img src="../src/assets/modelo_camiseta_renaciente_short.png"
-                        alt="Camiseta negra de cuello redondo">
-                    </a>                 
-                    <h3> CAMISETA CUELLO EN V</h3>
-                    <p class = 'precio'> $56.000</p>           
-                </article>
-                <article class= 'prenda' data-tallas='L' data-categoria="cuello-alto">
-                  <a href="../pages/detalleProductos.html">
-                        <img src="../src/assets/modelo_camiseta_renaciente_short.png"
-                        alt="Camiseta negra de cuello redondo">
-                    </a>                 
-                    <h3> CAMISETA CUELLO ALTO</h3>
-                    <p class = 'precio'> $56.000</p>           
-                </article>
-                <article class= 'prenda' data-tallas='XL' data-categoria="cuello-barco">
-                  <a href="../pages/detalleProductos.html">
-                        <img src="../src/assets/modelo_camiseta_renaciente_short.png"
-                        alt="Camiseta negra de cuello redondo">
-                    </a>                 
-                    <h3> CAMISETA CUELLO BARCO</h3>
-                    <p class = 'precio'> $56.000</p>           
-                </article>
-                <article class= 'prenda' data-tallas='XXL' data-categoria="cuello-henley">
-                  <a href="../pages/detalleProductos.html">
-                        <img src="../src/assets/Model_camiseta_redHands.png"
-                        alt="Camiseta negra de cuello redondo">
-                    </a>                 
-                    <h3> CAMISETA CUELLO HENLEY</h3>
-                    <p class = 'precio'> $56.000</p>           
-                </article>
-                <article class= 'prenda' data-tallas='XS' data-categoria="cuello-polo">
-                  <a href="../pages/detalleProductos.html">
-                        <img src="../src/assets/Model_camiseta_lightHead.png"
-                        alt="Camiseta negra de cuello redondo">
-                    </a>                 
-                    <h3> CAMISETA CUELLO POLO</h3>
-                    <p class = 'precio'> $56.000</p>           
-                </article>
-                
-               
-
-                <!-- TUVE QUE PONER LOS MISMOS PRODUCTOS EN REPETIDAS OCACIONES PARA 
-                 PROBAR QUE MI SIDEBAR FUERA FIJA Y AL PRIMER INTENTO NO FUNCIONO,
-                  SEGUIRE AVERIGUANDO COMO HACERLO -->
+        <section class="vitrina" id="vitrina">
+                <p id="estado-vitrina" class="stock-info">Cargando productos...</p>
         </section>
     </main>
     <footer> TODOS LOS DERECHOS RESERVADOS </footer>
-    <script src= '../js/index.js'></script>
+    <script src="../js/carrito.js"></script>
+    <script src="../js/sesion.js"></script>
+    <script src="../js/index.js"></script>
 </body>  
 </html>

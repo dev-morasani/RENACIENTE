@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi perfil — RENACIENTE</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="../styles/styles.css">
+</head>
+<body class="perfil-page">
+    <main class="contenido_principal">
+        <header class="topbar">
+            <div class="buscador"></div>
+            <nav class="topbar-nav">
+                <ul>
+                    <li><a href="./index.html">Inicio</a></li>
+                    <li><a href="./sobreNosotros.html">Sobre Nosotros</a></li>
+                    <li><a href="./contacto.html">Contacto</a></li>
+                </ul>
+            </nav>
+            <div class="acciones">
+                <a href="./carrito.html" class="carrito-menu" aria-label="Ver carrito">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                        <path d="M4 19a2 2 0 1 0 4 0a2 2 0 0 0 -4 0" />
+                        <path d="M10 17h-4v-14h-2" />
+                        <path d="M6 5l14 1l-.717 5.016m-7.783 1.984h-5.5" />
+                        <path d="M18 22l3.35 -3.284a2.143 2.143 0 0 0 .005 -3.071a2.242 2.242 0 0 0 -3.129 -.006l-.224 .22l-.223 -.22a2.242 2.242 0 0 0 -3.128 -.006a2.143 2.143 0 0 0 -.006 3.071l3.355 3.296" />
+                    </svg>
+                </a>
+                <div id="usuario-menu" class="usuario-menu">
+                    <a href="../pages/login.html" class="login-menu"><button class="btn-login" type="button">Iniciar sesión</button></a>
+                </div>
+            </div>
+        </header>
+
+        <section class="perfil-contenedor">
+            <h1>Mi perfil</h1>
+            <p class="subtitulo">Tu cuenta y el historial de tus compras</p>
+
+            <div id="perfil-sin-sesion" class="perfil-card" style="display:none;">
+                <p>No has iniciado sesión.</p>
+                <p><a href="./login.html">Inicia sesión</a> o <a href="./registro_user.html">crea una cuenta</a>.</p>
+            </div>
+
+            <div id="perfil-datos" class="perfil-card" style="display:none;">
+                <h2>Datos de la cuenta</h2>
+                <div class="perfil-dato"><span class="perfil-label">Nombre</span><span id="perfil-nombre"></span></div>
+                <div class="perfil-dato"><span class="perfil-label">Correo</span><span id="perfil-correo"></span></div>
+                <div class="perfil-dato"><span class="perfil-label">Teléfono</span><span id="perfil-telefono"></span></div>
+                <button type="button" id="perfil-cerrar-sesion" class="btn-secundario perfil-logout">Cerrar sesión</button>
+            </div>
+
+            <div class="perfil-card">
+                <h2>Historial de compras</h2>
+                <p class="subtitulo" id="historial-estado">Cargando compras...</p>
+                <div id="historial-compras"></div>
+            </div>
+        </section>
+    </main>
+
+    <footer>TODOS LOS DERECHOS RESERVADOS</footer>
+
+    <script src="../js/carrito.js"></script>
+    <script src="../js/sesion.js"></script>
+    <script src="../js/perfil.js"></script>
+</body>
+</html>
